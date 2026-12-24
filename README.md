@@ -9,3 +9,4 @@ Sitio estático: abre `index.html`. Para publicarlo con GitHub Pages:
    Si el repositorio se llama `TU-USUARIO.github.io`, la dirección es `https://TU-USUARIO.github.io/`.
 
 Los datos de pacientes están anonimizados.
+
